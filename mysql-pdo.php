@@ -15,6 +15,8 @@ try{
 echo "<br>";
 $result = $conn->query("show tables");
 while($row = $result->fetch(PDO::FETCH_NUM)){
-    print_r($row)."<br>";
+    echo "<pre>";
+    print_r($row);
+    echo "</pre>";
 }
 ?>
