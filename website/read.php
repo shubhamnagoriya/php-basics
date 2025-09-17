@@ -10,7 +10,7 @@ $students = $studentdata->fetchAll();
 // print_r($students);
 // echo "</pre>";
 
-echo "<h3>Students List</h3>";
+echo "<h3>Students with their details</h3>";
 echo "<table border='1'>";
 echo "<thead>
     <tr>

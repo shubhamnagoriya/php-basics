@@ -19,11 +19,11 @@ if(isset($_GET['id'])){
 
 <form action="" method="post">
     <input type="text" name="username" value="<?php echo $username;?>">
-    <br>
+    <br><br>
     <input type="text" name="name" value="<?php echo $name;?>">
-    <br>
+    <br><br>
     <input type="text" name="email" value="<?php echo $email;?>">
-    <br>
+    <br><br>
     <input type="text" name="course" value="<?php echo $course;?>">
     <br><br>
     <button name="update" value="<?php echo $id; ?>">Update Now</button>
